@@ -1,0 +1,41 @@
+{
+  "duckdbVersion": "1.4.4",
+  "preinstalledExtensions": [
+    {
+      "name": "parquet",
+      "repository": "core"
+    },
+    {
+      "name": "json",
+      "repository": "core"
+    },
+    {
+      "name": "httpfs",
+      "repository": "core"
+    },
+    {
+      "name": "excel",
+      "repository": "core"
+    },
+    {
+      "name": "icu",
+      "repository": "core"
+    },
+    {
+      "name": "iceberg",
+      "repository": "core"
+    },
+    {
+      "name": "inet",
+      "repository": "core"
+    },
+    {
+      "name": "spatial",
+      "repository": "core"
+    },
+    {
+      "name": "webbed",
+      "repository": "community"
+    }
+  ]
+}
