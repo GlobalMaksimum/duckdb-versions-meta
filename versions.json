@@ -1,5 +1,6 @@
 {
   "duckdbVersion": "1.4.4",
+  "duckdbJdbcVersion": "1.4.4.0",
   "preinstalledExtensions": [
     {
       "name": "parquet",
