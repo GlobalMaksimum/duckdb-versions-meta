@@ -37,6 +37,10 @@
     {
       "name": "webbed",
       "repository": "community"
+    },
+    {
+      "name": "avro",
+      "repository": "core"
     }
   ]
 }
