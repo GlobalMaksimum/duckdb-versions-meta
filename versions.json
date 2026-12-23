@@ -41,6 +41,10 @@
     {
       "name": "avro",
       "repository": "core"
+    },
+    {
+      "name": "azure",
+      "repository": "core"
     }
   ]
 }
